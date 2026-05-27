@@ -1,2 +1,2 @@
-# My-Bca-Journey-
+# My-Bca-Journey
 Day 1 of my coding journey 
